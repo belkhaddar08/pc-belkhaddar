@@ -36,6 +36,7 @@ DATA['2bac'].physique[0].sc='https://mega.nz/file/bwcGgSrS#nRuqlsK-v6ZPCJSP75ysJ
 DATA['2bac'].physique[1].s1='https://mega.nz/file/TlNjyJQJ#uLa9K8OkJW6ydf6tX1zWjTIVYpGd0zlty3ITiVNr_pg';
 DATA['2bac'].physique[1].s2='https://mega.nz/file/P8tU0aZT#aiQ3sU79A-lFtqumxt7YUE5kV3Tt80FxCWLX5VuIzWY';
 DATA['2bac'].physique[2].s1='https://mega.nz/file/60cCyQjK#A52Z1ts-hPYS9glSMWKt64_oxDFnrV8wRTX-tJ6Q_7o';
+DATA['2bac'].physique[2].s2='https://mega.nz/file/q0923A7Y#kK84IL-D-BPvBBTW_U2eVYv5OpuicXME7v0xscjQ5BU';
 function showPage(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('page-'+id).classList.add('active');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
 function handleLink(e,url){if(!url||url==='#'){e.preventDefault();e.stopPropagation();showToast();return false}updateCounter('downloads',true);return true}
 function showToast(){const t=document.getElementById('toast');t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),3000)}
